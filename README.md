@@ -2,7 +2,7 @@
 
 A 60-second Bangla browser game for Ekushey. Ten quick rounds: fuse falling letters into juktakkhor, build words, catch wrong spellings, split conjuncts and pick meanings. Ends with a title, a score card and a challenge link.
 
-**Play:** https://banglakotoparo.vercel.app
+**Play:** https://prantoverse.github.io/banglakotoparo/
 
 ## Run
 
@@ -12,7 +12,7 @@ One static `index.html`, no build step or dependencies.
 python3 -m http.server 8000
 ```
 
-Every push to `main` deploys to Vercel.
+Every push to `main` deploys to GitHub Pages.
 
 ## Edit
 
